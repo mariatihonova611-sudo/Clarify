@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Відгуки</title>
+    <link rel="stylesheet" href="DesReviews.css">
+</head>
+<body>
+    <img src="3.png" alt="Logo" class="rotating-img">
+  <form
+  action="https://formspree.io/f/xpprazrp"
+  method="POST">
+
+  <label>
+          <div class="header">
+        <nav>
+            <ul>
+                <li><a href="../index.html">На головну</a></li>
+                      </ul>
+        </nav>  
+    </div>
+  </label>
+
+    <div>
+      <label for="name">Ім'я та прізвище</label><br />
+      <input type="text" name="name" id="name" placeholder="Введіть Ваше ім'я ">
+    </div>
+    <div>
+      <label for="gmail">Ваша пошта</label><br />
+      <input type="text" name="gmail" id="gmail" placeholder="Введіть вашу пошту ">
+    </div>
+    <div>
+      <label for="type">Тип повідомлень</label><br />
+      <select name="type" id="type">
+        <option value="Reviews">Відгук</option>
+        <option value="Pobaj">Побажання</option>
+        <option value="Idea">Ідея</option>
+        <option value="Scar">Скарга</option>
+      </select>
+    </div>
+     <div>
+      <label for="mass">Ваш відгук</label><br />
+      <input type="text" name="mass" id="mass" placeholder="Введіть повідомлення ">
+    </div>
+    <div>
+      <label for="agree">Підтвердити відправлення</label>
+      <input type="checkbox" name="agree" id="agree" value="1">
+    </div>
+    <div>
+      <button type="submit">Відправити повідомлення</button>
+    </div>
+  </form>
+  <script src="Reviews.js"></script>
+</body>
+</html>
